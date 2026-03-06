@@ -100,8 +100,10 @@ Host            Gen      Cmd              Result
   - If SSH connection fails, verify ESXi SSH service is enabled
 
 ## References
+- [Blog](https://developer.hpe.com/blog/configure-isut-and-ams-for-vlcm-based-firmware-updates-on-gen-12-servers)
 - [VMware PowerCLI Installation Guide](https://developer.broadcom.com/powercli/installation-guide)
 - [Posh-SSH Module on PowerShell Gallery](https://www.powershellgallery.com/packages/Posh-SSH)
 
-Copyright
+
+## Copyright
 © Copyright 2026 Hewlett Packard Enterprise Development LP
